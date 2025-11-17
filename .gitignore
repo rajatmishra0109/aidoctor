@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+medical_faiss_index/
+*.egg-info/
+dist/
+build/
