@@ -1,0 +1,194 @@
+2025-11-15 00:42:14.042 IST [99733] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:42:14.046 IST [99733] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:42:14.046 IST [99733] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:42:14.047 IST [99733] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:42:14.052 IST [99739] LOG:  database system was shut down at 2025-11-15 00:42:13 IST
+2025-11-15 00:42:14.054 IST [99733] LOG:  database system is ready to accept connections
+2025-11-15 00:42:20.043 IST [99733] LOG:  received fast shutdown request
+2025-11-15 00:42:20.043 IST [99733] LOG:  aborting any active transactions
+2025-11-15 00:42:20.045 IST [99733] LOG:  background worker "logical replication launcher" (PID 99742) exited with exit code 1
+2025-11-15 00:42:20.045 IST [99737] LOG:  shutting down
+2025-11-15 00:42:20.045 IST [99737] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:42:20.082 IST [99737] LOG:  checkpoint complete: wrote 963 buffers (5.9%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.025 s, sync=0.011 s, total=0.037 s; sync files=310, longest=0.001 s, average=0.001 s; distance=4438 kB, estimate=4438 kB; lsn=0/1BDC830, redo lsn=0/1BDC830
+2025-11-15 00:42:20.086 IST [99733] LOG:  database system is shut down
+2025-11-15 00:42:31.728 IST [99767] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:42:31.732 IST [99767] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:42:31.732 IST [99767] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:42:31.732 IST [99767] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:42:31.736 IST [99773] LOG:  database system was shut down at 2025-11-15 00:42:29 IST
+2025-11-15 00:42:31.737 IST [99767] LOG:  database system is ready to accept connections
+2025-11-15 00:42:43.024 IST [99780] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:42:43.670 IST [99782] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:42:44.032 IST [99784] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:42:44.249 IST [99786] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:42:44.448 IST [99788] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:42:44.617 IST [99790] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:44:33.966 IST [99815] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:44:45.560 IST [99767] LOG:  received fast shutdown request
+2025-11-15 00:44:45.561 IST [99767] LOG:  aborting any active transactions
+2025-11-15 00:44:45.563 IST [99767] LOG:  background worker "logical replication launcher" (PID 99776) exited with exit code 1
+2025-11-15 00:44:45.563 IST [99771] LOG:  shutting down
+2025-11-15 00:44:45.563 IST [99771] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:44:45.570 IST [99771] LOG:  checkpoint complete: wrote 45 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.001 s, total=0.008 s; sync files=12, longest=0.001 s, average=0.001 s; distance=337 kB, estimate=337 kB; lsn=0/1C31708, redo lsn=0/1C31708
+2025-11-15 00:44:45.574 IST [99767] LOG:  database system is shut down
+2025-11-15 00:44:52.683 IST [99833] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:44:52.684 IST [99833] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:44:52.684 IST [99833] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:44:52.685 IST [99833] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:44:52.689 IST [99839] LOG:  database system was shut down at 2025-11-15 00:44:45 IST
+2025-11-15 00:44:52.712 IST [99833] LOG:  database system is ready to accept connections
+2025-11-15 00:45:03.471 IST [99846] FATAL:  database "healthcare_db" does not exist
+2025-11-15 00:49:52.692 IST [99837] LOG:  checkpoint starting: time
+2025-11-15 00:50:58.518 IST [99833] LOG:  received fast shutdown request
+2025-11-15 00:50:58.518 IST [99833] LOG:  aborting any active transactions
+2025-11-15 00:50:58.519 IST [219] FATAL:  terminating connection due to administrator command
+2025-11-15 00:50:58.521 IST [99833] LOG:  background worker "logical replication launcher" (PID 99842) exited with exit code 1
+2025-11-15 00:50:58.554 IST [99837] LOG:  checkpoint complete: wrote 964 buffers (5.9%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=65.848 s, sync=0.007 s, total=65.862 s; sync files=303, longest=0.001 s, average=0.001 s; distance=4441 kB, estimate=4441 kB; lsn=0/2087DE0, redo lsn=0/2087D50
+2025-11-15 00:50:58.555 IST [99837] LOG:  shutting down
+2025-11-15 00:50:58.555 IST [99837] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:50:58.556 IST [99837] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=3997 kB; lsn=0/2087E58, redo lsn=0/2087E58
+2025-11-15 00:50:58.560 IST [99833] LOG:  database system is shut down
+2025-11-15 00:51:05.722 IST [274] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:51:05.724 IST [274] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:51:05.724 IST [274] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:51:05.725 IST [274] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:51:05.731 IST [280] LOG:  database system was shut down at 2025-11-15 00:50:58 IST
+2025-11-15 00:51:05.735 IST [274] LOG:  database system is ready to accept connections
+2025-11-15 00:51:21.620 IST [274] LOG:  received fast shutdown request
+2025-11-15 00:51:21.620 IST [274] LOG:  aborting any active transactions
+2025-11-15 00:51:21.620 IST [288] FATAL:  terminating connection due to administrator command
+2025-11-15 00:51:21.623 IST [274] LOG:  background worker "logical replication launcher" (PID 283) exited with exit code 1
+2025-11-15 00:51:21.624 IST [278] LOG:  shutting down
+2025-11-15 00:51:21.624 IST [278] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:51:21.627 IST [278] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.004 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/2087F08, redo lsn=0/2087F08
+2025-11-15 00:51:21.632 IST [274] LOG:  database system is shut down
+2025-11-15 00:52:35.851 IST [318] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:52:35.852 IST [318] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:52:35.853 IST [318] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:52:35.853 IST [318] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:52:35.858 IST [324] LOG:  database system was shut down at 2025-11-15 00:51:21 IST
+2025-11-15 00:52:35.862 IST [318] LOG:  database system is ready to accept connections
+2025-11-15 00:54:08.220 IST [318] LOG:  received fast shutdown request
+2025-11-15 00:54:08.220 IST [318] LOG:  aborting any active transactions
+2025-11-15 00:54:08.221 IST [486] FATAL:  terminating connection due to administrator command
+2025-11-15 00:54:08.222 IST [318] LOG:  background worker "logical replication launcher" (PID 327) exited with exit code 1
+2025-11-15 00:54:08.223 IST [322] LOG:  shutting down
+2025-11-15 00:54:08.224 IST [322] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:54:08.228 IST [322] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.005 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/2087FB8, redo lsn=0/2087FB8
+2025-11-15 00:54:08.233 IST [318] LOG:  database system is shut down
+2025-11-15 00:54:23.134 IST [516] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 00:54:23.136 IST [516] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 00:54:23.136 IST [516] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 00:54:23.136 IST [516] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 00:54:23.141 IST [522] LOG:  database system was shut down at 2025-11-15 00:54:08 IST
+2025-11-15 00:54:23.144 IST [516] LOG:  database system is ready to accept connections
+2025-11-15 00:59:23.132 IST [520] LOG:  checkpoint starting: time
+2025-11-15 00:59:23.144 IST [520] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.001 s, total=0.012 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/20880D8, redo lsn=0/2088080
+2025-11-15 00:59:24.399 IST [516] LOG:  received fast shutdown request
+2025-11-15 00:59:24.400 IST [516] LOG:  aborting any active transactions
+2025-11-15 00:59:24.402 IST [516] LOG:  background worker "logical replication launcher" (PID 526) exited with exit code 1
+2025-11-15 00:59:24.403 IST [520] LOG:  shutting down
+2025-11-15 00:59:24.404 IST [520] LOG:  checkpoint starting: shutdown immediate
+2025-11-15 00:59:24.406 IST [520] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/2088150, redo lsn=0/2088150
+2025-11-15 00:59:24.412 IST [516] LOG:  database system is shut down
+2025-11-15 22:26:35.555 IST [2189] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-15 22:26:35.558 IST [2189] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-15 22:26:35.558 IST [2189] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-15 22:26:35.558 IST [2189] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-15 22:26:35.564 IST [2195] LOG:  database system was shut down at 2025-11-15 00:59:24 IST
+2025-11-15 22:26:35.568 IST [2189] LOG:  database system is ready to accept connections
+2025-11-15 22:31:35.565 IST [2193] LOG:  checkpoint starting: time
+2025-11-15 22:31:40.983 IST [2193] LOG:  checkpoint complete: wrote 53 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.403 s, sync=0.005 s, total=5.420 s; sync files=47, longest=0.001 s, average=0.001 s; distance=205 kB, estimate=205 kB; lsn=0/20BB918, redo lsn=0/20BB8C0
+2025-11-15 23:20:38.322 IST [5415] ERROR:  null value in column "name" of relation "doctors" violates not-null constraint
+2025-11-15 23:20:38.322 IST [5415] DETAIL:  Failing row contains (1, null, test@gmail.com, $2b$10$DpcKGgGMYTB4sSno20PCHelfVs/iKOOnAKyPZYpSHQ3fAMmpzD8Ba, 2025-11-15 23:20:38.315991).
+2025-11-15 23:20:38.322 IST [5415] STATEMENT:  INSERT INTO doctors(name,email,password) values($1,$2,$3)
+2025-11-15 23:21:36.065 IST [2193] LOG:  checkpoint starting: time
+2025-11-15 23:21:37.616 IST [2193] LOG:  checkpoint complete: wrote 15 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.527 s, sync=0.002 s, total=1.552 s; sync files=11, longest=0.001 s, average=0.001 s; distance=45 kB, estimate=189 kB; lsn=0/20C6D18, redo lsn=0/20C6CC0
+2025-11-15 23:21:51.663 IST [2245] ERROR:  syntax error at or near "desc" at character 1
+2025-11-15 23:21:51.663 IST [2245] STATEMENT:  desc doctor
+	desc
+	desc doctors
+	SELECT * FROM doctors;
+2025-11-15 23:26:36.631 IST [2193] LOG:  checkpoint starting: time
+2025-11-15 23:26:36.742 IST [2193] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.103 s, sync=0.001 s, total=0.113 s; sync files=1, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=170 kB; lsn=0/20C6F28, redo lsn=0/20C6ED0
+2025-11-15 23:56:36.625 IST [2193] LOG:  checkpoint starting: time
+2025-11-15 23:56:37.042 IST [2193] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.409 s, sync=0.002 s, total=0.419 s; sync files=5, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=153 kB; lsn=0/20C7370, redo lsn=0/20C7318
+2025-11-16 00:30:38.416 IST [2189] LOG:  received fast shutdown request
+2025-11-16 00:30:38.417 IST [2189] LOG:  aborting any active transactions
+2025-11-16 00:30:38.420 IST [2189] LOG:  background worker "logical replication launcher" (PID 2198) exited with exit code 1
+2025-11-16 00:30:38.421 IST [2193] LOG:  shutting down
+2025-11-16 00:30:38.421 IST [2193] LOG:  checkpoint starting: shutdown immediate
+2025-11-16 00:30:38.423 IST [2193] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=138 kB; lsn=0/20C7420, redo lsn=0/20C7420
+2025-11-16 00:30:38.430 IST [2189] LOG:  database system is shut down
+2025-11-17 00:15:32.450 IST [12622] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-17 00:15:32.451 IST [12622] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-17 00:15:32.451 IST [12622] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-17 00:15:32.452 IST [12622] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-17 00:15:32.458 IST [12628] LOG:  database system was shut down at 2025-11-16 00:30:38 IST
+2025-11-17 00:15:32.462 IST [12622] LOG:  database system is ready to accept connections
+2025-11-17 00:20:32.456 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 00:20:32.573 IST [12626] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.109 s, sync=0.001 s, total=0.119 s; sync files=3, longest=0.001 s, average=0.001 s; distance=8 kB, estimate=8 kB; lsn=0/20C9570, redo lsn=0/20C9518
+2025-11-17 00:21:39.136 IST [12909] ERROR:  relation "patients" already exists
+2025-11-17 00:21:39.136 IST [12909] STATEMENT:  CREATE TABLE patients (
+	  id SERIAL PRIMARY KEY,
+	  doctor_id INTEGER REFERENCES doctors(id) ON DELETE CASCADE,
+	  first_name TEXT NOT NULL,
+	  last_name TEXT NOT NULL,
+	  date_of_birth DATE,
+	  gender TEXT,
+	  phone TEXT,
+	  email TEXT,
+	  address TEXT,
+	  city TEXT,
+	  state TEXT,
+	  zip_code TEXT,
+	  emergency_contact TEXT,
+	  emergency_phone TEXT,
+	  blood_type TEXT,
+	  allergies TEXT,
+	  current_medications TEXT,
+	  medical_history TEXT,
+	  insurance_provider TEXT,
+	  insurance_number TEXT,
+	  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+	);
+2025-11-17 00:25:32.570 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 00:25:37.779 IST [12626] LOG:  checkpoint complete: wrote 51 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.197 s, sync=0.006 s, total=5.210 s; sync files=46, longest=0.001 s, average=0.001 s; distance=200 kB, estimate=200 kB; lsn=0/20FB650, redo lsn=0/20FB5C0
+2025-11-17 00:45:32.755 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 00:45:33.895 IST [12626] LOG:  checkpoint complete: wrote 11 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.126 s, sync=0.002 s, total=1.141 s; sync files=10, longest=0.001 s, average=0.001 s; distance=23 kB, estimate=182 kB; lsn=0/21015D0, redo lsn=0/2101578
+2025-11-17 01:00:04.270 IST [12909] ERROR:  relation "table_name" does not exist
+2025-11-17 01:00:04.270 IST [12909] STATEMENT:  TRUNCATE TABLE table_name CASCADE;
+2025-11-17 01:00:32.887 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 01:00:33.202 IST [12626] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.307 s, sync=0.002 s, total=0.316 s; sync files=4, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=164 kB; lsn=0/2101A68, redo lsn=0/2101A10
+2025-11-17 01:02:08.550 IST [12909] ERROR:  syntax error at or near "patient" at character 33
+2025-11-17 01:02:08.550 IST [12909] STATEMENT:  TRUNCATE TABLE patients CASCADE
+	patient
+	patients
+	select * from patients
+	select * from doctors
+	SELECT * FROM patients;
+2025-11-17 01:03:08.110 IST [12909] ERROR:  relation "table_name" does not exist
+2025-11-17 01:03:08.110 IST [12909] STATEMENT:  TRUNCATE TABLE table_name RESTART IDENTITY;
+2025-11-17 01:05:32.253 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 01:05:33.591 IST [12626] LOG:  checkpoint complete: wrote 13 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.327 s, sync=0.003 s, total=1.339 s; sync files=13, longest=0.001 s, average=0.001 s; distance=51 kB, estimate=153 kB; lsn=0/210E938, redo lsn=0/210E8E0
+2025-11-17 01:10:32.589 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 01:10:33.625 IST [12626] LOG:  checkpoint complete: wrote 10 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.025 s, sync=0.002 s, total=1.036 s; sync files=11, longest=0.001 s, average=0.001 s; distance=29 kB, estimate=140 kB; lsn=0/2115ED8, redo lsn=0/2115E80
+2025-11-17 01:25:32.572 IST [12626] LOG:  checkpoint starting: time
+2025-11-17 01:25:32.681 IST [12626] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.103 s, sync=0.001 s, total=0.112 s; sync files=1, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=126 kB; lsn=0/2116130, redo lsn=0/21160D8
+2025-11-17 01:29:47.967 IST [12622] LOG:  received fast shutdown request
+2025-11-17 01:29:47.968 IST [12622] LOG:  aborting any active transactions
+2025-11-17 01:29:47.971 IST [12622] LOG:  background worker "logical replication launcher" (PID 12631) exited with exit code 1
+2025-11-17 01:29:47.972 IST [12626] LOG:  shutting down
+2025-11-17 01:29:47.973 IST [12626] LOG:  checkpoint starting: shutdown immediate
+2025-11-17 01:29:47.976 IST [12626] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.004 s; sync files=5, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=114 kB; lsn=0/2116668, redo lsn=0/2116668
+2025-11-17 01:29:47.984 IST [12622] LOG:  database system is shut down
+2025-11-17 10:41:06.621 IST [18646] LOG:  starting PostgreSQL 18.1 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit
+2025-11-17 10:41:06.623 IST [18646] LOG:  listening on IPv6 address "::1", port 5432
+2025-11-17 10:41:06.623 IST [18646] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-11-17 10:41:06.623 IST [18646] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-11-17 10:41:06.629 IST [18653] LOG:  database system was shut down at 2025-11-17 01:29:47 IST
+2025-11-17 10:41:06.634 IST [18646] LOG:  database system is ready to accept connections
+2025-11-17 10:46:06.636 IST [18651] LOG:  checkpoint starting: time
+2025-11-17 10:46:06.646 IST [18651] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.011 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/2116770, redo lsn=0/2116718
+2025-11-17 10:51:06.654 IST [18651] LOG:  checkpoint starting: time
+2025-11-17 10:51:07.071 IST [18651] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.410 s, sync=0.002 s, total=0.418 s; sync files=5, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=1 kB; lsn=0/2116DD8, redo lsn=0/2116D80
