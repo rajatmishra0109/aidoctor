@@ -233,3 +233,11 @@
 2025-11-17 14:25:58.299 IST [24228] LOG:  checkpoint complete: wrote 47 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.785 s, sync=0.004 s, total=4.795 s; sync files=42, longest=0.001 s, average=0.001 s; distance=222 kB, estimate=241 kB; lsn=0/21C82B8, redo lsn=0/21C6428
 2025-11-17 14:35:53.369 IST [24228] LOG:  checkpoint starting: time
 2025-11-17 14:35:53.583 IST [24228] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.205 s, sync=0.001 s, total=0.216 s; sync files=2, longest=0.001 s, average=0.001 s; distance=13 kB, estimate=218 kB; lsn=0/21C98C8, redo lsn=0/21C9870
+2025-11-17 16:31:24.217 IST [24224] LOG:  received fast shutdown request
+2025-11-17 16:31:24.218 IST [24224] LOG:  aborting any active transactions
+2025-11-17 16:31:24.219 IST [26520] FATAL:  terminating connection due to administrator command
+2025-11-17 16:31:24.224 IST [24224] LOG:  background worker "logical replication launcher" (PID 24233) exited with exit code 1
+2025-11-17 16:31:24.228 IST [24228] LOG:  shutting down
+2025-11-17 16:31:24.229 IST [24228] LOG:  checkpoint starting: shutdown immediate
+2025-11-17 16:31:24.232 IST [24228] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.001 s, total=0.005 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=196 kB; lsn=0/21C9978, redo lsn=0/21C9978
+2025-11-17 16:31:24.239 IST [24224] LOG:  database system is shut down
