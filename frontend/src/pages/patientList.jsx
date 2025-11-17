@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Search, Plus, Download, User, Calendar, Phone } from 'lucide-react';
 import api from '../api/api.js';
+import { useNavigate } from 'react-router-dom';
 
 export default function PatientsList() {
   const [patients, setPatients] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [filterStatus, setFilterStatus] = useState('all');
-
+  const navigate=useNavigate();
   useEffect(() => {
     getPatients();
   }, []);
@@ -23,7 +24,9 @@ export default function PatientsList() {
       console.error("Error fetching patients", err);
     }
   };
-
+  const passtotreatmentpage = (id) => {
+  navigate(`/ai-treatment-generation/${id}`);
+  };
   // Helper: Calculate Age
   const calculateAge = (dob) => {
     const birth = new Date(dob);
@@ -49,7 +52,8 @@ export default function PatientsList() {
             <h1 className="text-3xl font-bold text-gray-800">Patients</h1>
             <p className="text-gray-600 mt-1">Manage and view all patient records</p>
           </div>
-          <button className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-lg hover:shadow-lg transition font-semibold">
+          <button className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-lg hover:shadow-lg transition font-semibold"
+            onClick={()=>navigate('/add-patient')}>
             <Plus className="w-5 h-5" />
             Add New Patient
           </button>
@@ -114,8 +118,9 @@ export default function PatientsList() {
                     </td>
 
                     <td className="px-6 py-4">
-                      <button className="text-blue-600 hover:underline font-semibold text-sm">
-                        View Details
+                      <button className="text-blue-600 hover:underline font-semibold text-sm"
+                        onClick={()=>passtotreatmentpage(p.id)}>
+                        TREATMENT
                       </button>
                     </td>
                   </tr>

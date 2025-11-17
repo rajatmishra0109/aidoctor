@@ -59,3 +59,26 @@ export const getPatients= async (req, res)=>{
         res.status(500).send("Server Error");
     }   
 }   
+
+
+export const getPatientById = async (req, res) => {
+    const patientId = parseInt(req.params.id);   // FIX 1
+    const doc_id = req.user.userId;
+
+    try {
+        const result = await pool.query(
+            "SELECT * FROM patients WHERE id = $1 AND doctor_id = $2",
+            [patientId, doc_id]
+        );
+
+        if (result.rows.length === 0) {
+            return res.status(404).json({ msg: "Patient not found" });
+        }
+
+        res.status(200).json({ patient: result.rows[0] });
+
+    } catch (err) {
+        console.error(err.message);
+        res.status(500).send("Server Error");
+    }
+};

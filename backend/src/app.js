@@ -9,6 +9,7 @@ import pool from "../src/DB/db.js";
 //routes -> router -> controllers -> services -> models -> database
 import authRouter from "../src/routes/auth.route.js";
 import patientRouter from "./routes/patient.route.js";
+import quicktreatmentRouter from "./routes/quicktreatment.route.js";
 const app = express();
 dotenv.config();
 app.use(express.json());
@@ -31,5 +32,5 @@ app.get("/test-db", async (req, res) => {
 
 app.use("/api/v1/auth" ,authRouter);
 app.use("/api/v1/patients", patientRouter);
-
+app.use("/api/v1/quicktreatment", quicktreatmentRouter);
 export default app;

@@ -5,8 +5,9 @@ import Signup from "../src/pages/signup.jsx";
 import Dashboard from "../src/pages/dashboard.jsx";
 import AddPatient from "../src/pages/addPatient.jsx";
 import PatientList from "../src/pages/patientList.jsx";
-import TreatmentInput from "../src/pages/treatment.jsx";
-import AIGeneration from "../src/pages/aiGeneration.jsx";
+import TreatmentInput from "./pages/quicktreatmentinput.jsx";
+import QuickAIGeneration from "../src/pages/quicktreatmentGeneration.jsx";
+import PatientDetail from "./pages/ai-treatment-generation.jsx";
 
 export default function App() {
   return (
@@ -18,8 +19,9 @@ export default function App() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/add-patient" element={<AddPatient />} />
         <Route path="/patients" element={<PatientList />} />
-        <Route path="/treatment-input" element={<TreatmentInput />} />
-        <Route path="/ai-generation" element={<AIGeneration />} />
+        <Route path="/quick-treatment-input" element={<TreatmentInput />} />
+        <Route path="/quick-treatment-generation" element={<QuickAIGeneration />} />
+        <Route path="/ai-treatment-generation/:id" element={<PatientDetail />} />
       </Routes>
       </BrowserRouter>
   );
